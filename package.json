@@ -50,5 +50,10 @@
   },
   "overrides": {
     "websocket-driver": "^0.8.3"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js"
+    }
   }
 }
